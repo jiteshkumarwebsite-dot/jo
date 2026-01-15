@@ -23,7 +23,11 @@ export function AppHeader() {
           <Logo />
         </div>
         <div className="flex flex-1 items-center justify-end space-x-4">
-          <div className="relative flex-1 max-w-sm ml-8">
+          <Button variant="ghost" size="icon">
+              <Settings className="h-5 w-5" />
+              <span className="sr-only">Settings</span>
+          </Button>
+          <div className="relative flex-1 max-w-sm ml-2">
             <Search className="absolute left-3 top-1/2 -translate-y-1/2 h-5 w-5 text-muted-foreground" />
             <Input placeholder="Search videos..." className="pl-10" />
           </div>
@@ -40,10 +44,6 @@ export function AppHeader() {
                 <AvatarFallback>SG</AvatarFallback>
               </Avatar>
             </Link>
-            <Button variant="ghost" size="icon">
-                <Settings className="h-5 w-5" />
-                <span className="sr-only">Settings</span>
-            </Button>
           </nav>
         </div>
       </div>
