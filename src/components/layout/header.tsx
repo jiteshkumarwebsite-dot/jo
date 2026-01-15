@@ -4,7 +4,7 @@ import Link from "next/link";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
-import { Search, Upload } from "lucide-react";
+import { Search, Upload, Settings } from "lucide-react";
 import { Logo } from "@/components/logo";
 import { UploadDialog } from "@/components/upload-dialog";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
@@ -28,6 +28,10 @@ export function AppHeader() {
             <Input placeholder="Search videos..." className="pl-10" />
           </div>
           <nav className="flex items-center space-x-2">
+            <Button variant="ghost" size="icon">
+                <Settings className="h-5 w-5" />
+                <span className="sr-only">Settings</span>
+            </Button>
             <UploadDialog>
               <Button variant="ghost">
                 <Upload className="h-5 w-5" />
