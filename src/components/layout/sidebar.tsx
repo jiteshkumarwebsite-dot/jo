@@ -7,12 +7,10 @@ import {
   SidebarMenuItem,
   SidebarMenuButton,
   SidebarHeader,
-  SidebarTrigger,
 } from "@/components/ui/sidebar";
 import { usePathname } from "next/navigation";
 import Link from "next/link";
 import { Logo } from "../logo";
-import { AppHeader } from "./header";
 
 const menuItems = [
   { href: "/", label: "Home", icon: Home },
@@ -25,8 +23,7 @@ export function AppSidebar() {
   const pathname = usePathname();
 
   return (
-    <>
-    <Sidebar collapsible="icon" className="hidden md:flex">
+    <Sidebar collapsible="icon">
       <SidebarHeader>
         <Logo />
       </SidebarHeader>
@@ -46,6 +43,5 @@ export function AppSidebar() {
         ))}
       </SidebarMenu>
     </Sidebar>
-    </>
   );
 }
