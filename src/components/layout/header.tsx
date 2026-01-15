@@ -28,10 +28,6 @@ export function AppHeader() {
             <Input placeholder="Search videos..." className="pl-10" />
           </div>
           <nav className="flex items-center space-x-2">
-            <Button variant="ghost" size="icon">
-                <Settings className="h-5 w-5" />
-                <span className="sr-only">Settings</span>
-            </Button>
             <UploadDialog>
               <Button variant="ghost">
                 <Upload className="h-5 w-5" />
@@ -44,6 +40,10 @@ export function AppHeader() {
                 <AvatarFallback>SG</AvatarFallback>
               </Avatar>
             </Link>
+            <Button variant="ghost" size="icon">
+                <Settings className="h-5 w-5" />
+                <span className="sr-only">Settings</span>
+            </Button>
           </nav>
         </div>
       </div>
