@@ -1,0 +1,163 @@
+import { PlaceHolderImages } from './placeholder-images';
+
+export interface Video {
+  id: string;
+  title: string;
+  thumbnailUrl: string;
+  thumbnailHint: string;
+  channelName: string;
+  channelAvatarUrl: string;
+  channelAvatarHint: string;
+  views: string;
+  uploadedAt: string;
+  duration: string;
+}
+
+const getImage = (id: string) => PlaceHolderImages.find(p => p.id === id);
+
+export const mockVideos: Video[] = [
+  {
+    id: '1',
+    title: 'Exploring the Mountains of a Lost World',
+    thumbnailUrl: getImage('video-1')?.imageUrl || '',
+    thumbnailHint: getImage('video-1')?.imageHint || '',
+    channelName: 'AdventureSeeker',
+    channelAvatarUrl: getImage('avatar-1')?.imageUrl || '',
+    channelAvatarHint: getImage('avatar-1')?.imageHint || '',
+    views: '1.2M',
+    uploadedAt: '2 days ago',
+    duration: '12:34',
+  },
+  {
+    id: '2',
+    title: 'Ultimate Guide to Coding a Full-Stack App in 24 Hours',
+    thumbnailUrl: getImage('video-2')?.imageUrl || '',
+    thumbnailHint: getImage('video-2')?.imageHint || '',
+    channelName: 'CodeWizard',
+    channelAvatarUrl: getImage('avatar-2')?.imageUrl || '',
+    channelAvatarHint: getImage('avatar-2')?.imageHint || '',
+    views: '890K',
+    uploadedAt: '1 week ago',
+    duration: '24:01:15',
+  },
+  {
+    id: '3',
+    title: 'The Most Delicious Street Food in Tokyo',
+    thumbnailUrl: getImage('video-3')?.imageUrl || '',
+    thumbnailHint: getImage('video-3')?.imageHint || '',
+    channelName: 'FoodieJourneys',
+    channelAvatarUrl: getImage('avatar-3')?.imageUrl || '',
+    channelAvatarHint: getImage('avatar-3')?.imageHint || '',
+    views: '2.5M',
+    uploadedAt: '3 weeks ago',
+    duration: '18:52',
+  },
+  {
+    id: '4',
+    title: 'How to Meditate for Beginners: A 10-Minute Guide',
+    thumbnailUrl: getImage('video-4')?.imageUrl || '',
+    thumbnailHint: getImage('video-4')?.imageHint || '',
+    channelName: 'MindfulMoments',
+    channelAvatarUrl: getImage('avatar-4')?.imageUrl || '',
+    channelAvatarHint: getImage('avatar-4')?.imageHint || '',
+    views: '500K',
+    uploadedAt: '1 month ago',
+    duration: '10:05',
+  },
+  {
+    id: '5',
+    title: 'Building a Smart Home with Raspberry Pi',
+    thumbnailUrl: getImage('video-5')?.imageUrl || '',
+    thumbnailHint: getImage('video-5')?.imageHint || '',
+    channelName: 'TechTinker',
+    channelAvatarUrl: getImage('avatar-1')?.imageUrl || '',
+    channelAvatarHint: getImage('avatar-1')?.imageHint || '',
+    views: '765K',
+    uploadedAt: '5 days ago',
+    duration: '25:10',
+  },
+  {
+    id: '6',
+    title: 'The Physics of Time Travel Explained',
+    thumbnailUrl: getImage('video-6')?.imageUrl || '',
+    thumbnailHint: getImage('video-6')?.imageHint || '',
+    channelName: 'SciExplained',
+    channelAvatarUrl: getImage('avatar-2')?.imageUrl || '',
+    channelAvatarHint: getImage('avatar-2')?.imageHint || '',
+    views: '3.1M',
+    uploadedAt: '2 months ago',
+    duration: '22:00',
+  },
+  {
+    id: '7',
+    title: 'A Cinematic Journey Through Iceland',
+    thumbnailUrl: getImage('video-7')?.imageUrl || '',
+    thumbnailHint: getImage('video-7')?.imageHint || '',
+    channelName: 'WanderlustFilms',
+    channelAvatarUrl: getImage('avatar-3')?.imageUrl || '',
+    channelAvatarHint: getImage('avatar-3')?.imageHint || '',
+    views: '980K',
+    uploadedAt: '19 hours ago',
+    duration: '08:15',
+  },
+  {
+    id: '8',
+    title: 'The Art of Making Sourdough Bread',
+    thumbnailUrl: getImage('video-8')?.imageUrl || '',
+    thumbnailHint: getImage('video-8')?.imageHint || '',
+    channelName: 'KitchenCraft',
+    channelAvatarUrl: getImage('avatar-4')?.imageUrl || '',
+    channelAvatarHint: getImage('avatar-4')?.imageHint || '',
+    views: '1.8M',
+    uploadedAt: '3 days ago',
+    duration: '35:45',
+  },
+    {
+    id: '9',
+    title: 'Urban Exploration: Abandoned Theme Park',
+    thumbnailUrl: getImage('video-9')?.imageUrl || '',
+    thumbnailHint: getImage('video-9')?.imageHint || '',
+    channelName: 'ExploreMore',
+    channelAvatarUrl: getImage('avatar-1')?.imageUrl || '',
+    channelAvatarHint: getImage('avatar-1')?.imageHint || '',
+    views: '620K',
+    uploadedAt: '10 days ago',
+    duration: '14:20',
+  },
+  {
+    id: '10',
+    title: 'Learn to Play Guitar in 30 Days',
+    thumbnailUrl: getImage('video-10')?.imageUrl || '',
+    thumbnailHint: getImage('video-10')?.imageHint || '',
+    channelName: 'MusicMastery',
+    channelAvatarUrl: getImage('avatar-2')?.imageUrl || '',
+    channelAvatarHint: getImage('avatar-2')?.imageHint || '',
+    views: '4.2M',
+    uploadedAt: '4 months ago',
+    duration: '45:00',
+  },
+  {
+    id: '11',
+    title: 'My Daily Productivity System',
+    thumbnailUrl: getImage('video-11')?.imageUrl || '',
+    thumbnailHint: getImage('video-11')?.imageHint || '',
+    channelName: 'ProductivePro',
+    channelAvatarUrl: getImage('avatar-3')?.imageUrl || '',
+    channelAvatarHint: getImage('avatar-3')?.imageHint || '',
+    views: '1.1M',
+    uploadedAt: '2 weeks ago',
+    duration: '11:30',
+  },
+  {
+    id: '12',
+    title: 'Creating Stunning Animations with CSS',
+    thumbnailUrl: getImage('video-12')?.imageUrl || '',
+    thumbnailHint: getImage('video-12')?.imageHint || '',
+    channelName: 'DesignSensei',
+    channelAvatarUrl: getImage('avatar-4')?.imageUrl || '',
+    channelAvatarHint: getImage('avatar-4')?.imageHint || '',
+    views: '950K',
+    uploadedAt: '3 days ago',
+    duration: '19:55',
+  },
+];

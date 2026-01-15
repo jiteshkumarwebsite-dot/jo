@@ -1,3 +1,100 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "video-1",
+      "description": "A dramatic mountain landscape at sunrise.",
+      "imageUrl": "https://images.unsplash.com/photo-1612539473441-dfc1cefd5e1e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bW91bnRhaW4lMjBsYW5kc2NhcGV8ZW58MHx8fHwxNzY4MzY1NTYwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mountain landscape"
+    },
+    {
+      "id": "video-2",
+      "description": "A person coding on a laptop with multiple monitors in a dark room.",
+      "imageUrl": "https://images.unsplash.com/photo-1610563166150-b34df4f3bcd6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjb2RpbmclMjBzZXR1cHxlbnwwfHx8fDE3Njg0NTcyNjl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "coding setup"
+    },
+    {
+      "id": "video-3",
+      "description": "A vibrant and busy street food market in Tokyo at night.",
+      "imageUrl": "https://images.unsplash.com/photo-1550989460-0adf9ea622e2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxmb29kJTIwbWFya2V0fGVufDB8fHx8MTc2ODQ1NzI2OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "food market"
+    },
+    {
+      "id": "video-4",
+      "description": "A serene person meditating on a beach with the ocean in the background.",
+      "imageUrl": "https://images.unsplash.com/photo-1726160834926-dddd01dd5aa2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzZXJlbmUlMjBiZWFjaHxlbnwwfHx8fDE3Njg0MTA5MDl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "serene beach"
+    },
+    {
+      "id": "video-5",
+      "description": "A workbench with a Raspberry Pi and various electronic components.",
+      "imageUrl": "https://images.unsplash.com/photo-1682971829405-42b40b5f0895?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxlbGVjdHJvbmljcyUyMHByb2plY3R8ZW58MHx8fHwxNzY4NDU3MjY5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "electronics project"
+    },
+    {
+      "id": "video-6",
+      "description": "An abstract representation of spacetime and a black hole.",
+      "imageUrl": "https://images.unsplash.com/photo-1484589065579-248aad0d8b13?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxhYnN0cmFjdCUyMHNwYWNlfGVufDB8fHx8MTc2ODM3OTc5OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "abstract space"
+    },
+    {
+      "id": "video-7",
+      "description": "A stunning aerial view of a waterfall in Iceland.",
+      "imageUrl": "https://images.unsplash.com/photo-1575044577556-9f59571a0828?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxJY2VsYW5kJTIwd2F0ZXJmYWxsfGVufDB8fHx8MTc2ODQ1NzI2OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "Iceland waterfall"
+    },
+    {
+      "id": "video-8",
+      "description": "A close-up shot of a freshly baked sourdough loaf.",
+      "imageUrl": "https://images.unsplash.com/photo-1639407503825-f8e665c49b00?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxhcnRpc2FuJTIwYnJlYWR8ZW58MHx8fHwxNzY4MzkzMjQ5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "artisan bread"
+    },
+    {
+      "id": "video-9",
+      "description": "An eerie, abandoned ferris wheel in a deserted theme park.",
+      "imageUrl": "https://images.unsplash.com/photo-1657139218511-9eac76ce0955?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxhYmFuZG9uZWQlMjBwYXJrfGVufDB8fHx8MTc2ODQ1NzI2OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "abandoned park"
+    },
+    {
+      "id": "video-10",
+      "description": "A person's hands playing an acoustic guitar.",
+      "imageUrl": "https://images.unsplash.com/photo-1519836957270-ef1076fbae8f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxwbGF5aW5nJTIwZ3VpdGFyfGVufDB8fHx8MTc2ODQ1NzI2OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "playing guitar"
+    },
+    {
+      "id": "video-11",
+      "description": "A clean and organized desk setup with a laptop and notebook.",
+      "imageUrl": "https://images.unsplash.com/7/Top_view.jpg?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxvcmdhbml6ZWQlMjBkZXNrfGVufDB8fHx8MTc2ODQyNTMwMnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "organized desk"
+    },
+    {
+      "id": "video-12",
+      "description": "Abstract colorful shapes moving on a computer screen.",
+      "imageUrl": "https://images.unsplash.com/photo-1760173048200-f11d5346d28f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxkaWdpdGFsJTIwYW5pbWF0aW9ufGVufDB8fHx8MTc2ODQ1NzI2OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "digital animation"
+    },
+    {
+      "id": "avatar-1",
+      "description": "A smiling person with glasses.",
+      "imageUrl": "https://images.unsplash.com/photo-1521119989659-a83eee488004?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3Njg0NTYzODZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "avatar-2",
+      "description": "A person with a backpack looking at a mountain view.",
+      "imageUrl": "https://images.unsplash.com/photo-1728574469443-dd48890ba342?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxoaWtlciUyMHBlcnNvbnxlbnwwfHx8fDE3Njg0NTcyNjl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hiker person"
+    },
+    {
+      "id": "avatar-3",
+      "description": "A close-up portrait of a woman with curly hair.",
+      "imageUrl": "https://images.unsplash.com/photo-1610655507808-a59293f4e332?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHx3b21hbiUyMHBvcnRyYWl0fGVufDB8fHx8MTc2ODMzNTg3OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman portrait"
+    },
+    {
+      "id": "avatar-4",
+      "description": "A person wearing a hat and sunglasses.",
+      "imageUrl": "https://images.unsplash.com/photo-1542596767-e9c33dc85019?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxwZXJzb24lMjBzdW5nbGFzc2VzfGVufDB8fHx8MTc2ODQxMDY0N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person sunglasses"
+    }
+  ]
 }
